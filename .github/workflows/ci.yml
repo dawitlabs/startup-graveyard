@@ -15,3 +15,22 @@ jobs:
       - run: node --test services/research/ingest.test.mjs
 
       - run: node --test services/research/ranking.test.mjs
+
+      - run: npx playwright install --with-deps chromium
+      - run: npm run test:e2e
+  editorial:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: services/editorial
+    env:
+      PAYLOAD_SECRET: ci-only-not-for-production-secret
+      DATABASE_URI: postgres://ci:ci@localhost:5432/ci
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install
+      - run: npx payload generate:importmap
+      - run: npx tsc --noEmit

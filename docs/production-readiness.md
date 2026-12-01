@@ -1,0 +1,3 @@
+# Production readiness — checkpoint, not release approval
+
+Added browser smoke tests and editorial typecheck/import-map CI. Hardened public company reads and explicit authenticated writes; publication checks now merge partial updates with existing data. Remaining: review invalidation on substantive edits, role separation, first admin bootstrap, database migrations and live integration tests, lockfiles and dependency/license audit, network isolation, search concurrency, verified content, backups, deployment and browser accessibility/performance measurements. Do not expose editorial service publicly until these gates pass. Preview records remain illustrative. No production deployment authorized or performed.
