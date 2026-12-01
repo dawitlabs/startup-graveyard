@@ -1,0 +1,10 @@
+"use client";
+import {useEffect,useState} from "react";
+import Link from "next/link";
+import {Cookie,Settings2} from "lucide-react";
+const KEY="sg-consent-v1";
+export default function CookieConsent(){
+const [open,setOpen]=useState(false),[custom,setCustom]=useState(false),[analytics,setAnalytics]=useState(false);
+useEffect(()=>{try{const raw=localStorage.getItem(KEY);if(!raw)setOpen(true);else setAnalytics(JSON.parse(raw).analytics===true)}catch{setOpen(true)}const show=()=>{setCustom(true);setOpen(true)};window.addEventListener("sg-cookie-settings",show);return()=>window.removeEventListener("sg-cookie-settings",show)},[]);
+function save(value:boolean){try{localStorage.setItem(KEY,JSON.stringify({analytics:value,version:1,updatedAt:new Date().toISOString()}))}catch{}setAnalytics(value);setOpen(false);setCustom(false)}
+return <><button className="cookie-settings-link" onClick={()=>{setCustom(true);setOpen(true)}}><Settings2 size={15}/> Cookie settings</button>{open&&<aside className="cookie-banner" aria-label="Cookie preferences"><div className="cookie-heading"><span className="cookie-symbol"><Cookie size={22}/></span><h2>Your privacy matters.</h2></div><p>We use local storage to remember your preferences. Optional analytics are currently not installed. You can choose your preferences for this site.</p>{custom&&<div className="cookie-options"><label><span>Essential preferences <small>Required for saved settings</small></span><input type="checkbox" checked disabled/></label><label><span>Optional analytics <small>Off unless you allow it</small></span><input type="checkbox" checked={analytics} onChange={e=>setAnalytics(e.target.checked)}/></label></div>}<div className="cookie-actions"><button onClick={()=>save(false)}>Reject optional</button><button onClick={()=>custom?save(analytics):setCustom(true)}>{custom?"Save preferences":"Customize"}</button><button className="cookie-accept" onClick={()=>save(true)}>Accept all</button></div><div className="cookie-links"><Link href="/legal/cookies">Cookie policy</Link><Link href="/legal/privacy">Privacy policy</Link></div></aside>}</>}

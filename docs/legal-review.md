@@ -1,0 +1,1 @@
+Draft legal pages reflect public preview assumptions. Owner identity, jurisdiction, contact channel, actual hosting logs/retention and deployed tracking require verification before formal legal publication. Consent records local preference only; no analytics integration. Future tracking must check consent before loading. Browser tests pending.
