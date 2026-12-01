@@ -1,0 +1,27 @@
+name: Generate dependency lockfiles
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lockfiles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: |
+          for dir in . services/editorial services/research; do
+            (cd "$dir" && npm install --package-lock-only --ignore-scripts)
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: dependency-lockfiles
+          path: |
+            package-lock.json
+            services/editorial/package-lock.json
+            services/research/package-lock.json
+          if-no-files-found: error
