@@ -20,6 +20,16 @@ jobs:
       - run: npm run test:e2e
   editorial:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_USER: ci
+          POSTGRES_PASSWORD: ci
+          POSTGRES_DB: ci
+        ports:
+          - 5432:5432
+        options: --health-cmd pg_isready --health-interval 10s --health-timeout 5s --health-retries 5
     defaults:
       run:
         working-directory: services/editorial
@@ -34,3 +44,5 @@ jobs:
       - run: npm install
       - run: npx payload generate:importmap
       - run: npx tsc --noEmit
+
+      - run: npx tsx tests/integration.ts
