@@ -36,7 +36,10 @@
     "react-virtuoso": "^4.14.0",
     "flexsearch": "^0.8.2",
     "@observablehq/plot": "^0.6.17",
-    "pdfjs-dist": "^5.4.0"
+    "pdfjs-dist": "^5.4.0",
+    "yjs": "^13.6.27",
+    "cytoscape": "^3.33.0",
+    "apache-arrow": "^21.0.0"
   },
   "devDependencies": {
     "typescript": "^5.9.0",

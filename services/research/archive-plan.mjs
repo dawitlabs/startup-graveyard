@@ -1,0 +1,1 @@
+import {canonicalSource} from "./ingest.mjs";export function archivePlan(raw,hosts){return {url:canonicalSource(raw,hosts),captureStatus:"pending",rightsStatus:"pending",maxPages:20,maxSeconds:120,maxBytes:50000000}}
