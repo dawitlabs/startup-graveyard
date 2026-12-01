@@ -1,0 +1,1 @@
+Imported upstream Shape Hero (MIT), adapting only utility import. Homepage uses actual archive names as decorative physics shapes. Existing archive filters retained. Full registry installer remains unexecuted. Build and browser review pending.
