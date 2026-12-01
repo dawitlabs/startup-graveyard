@@ -20,7 +20,8 @@
     "server-only": "^0.0.1",
     "echarts": "^5.6.0",
     "sigma": "^3.0.0",
-    "graphology": "^0.26.0"
+    "graphology": "^0.26.0",
+    "geist": "^1.4.0"
   },
   "devDependencies": {
     "typescript": "^5.9.0",
