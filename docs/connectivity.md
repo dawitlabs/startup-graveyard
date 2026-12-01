@@ -1,0 +1,3 @@
+# Connectivity checkpoint
+
+Set EDITORIAL_URL on the public web service to read reviewed published companies. Without it, all pages use illustrative preview data. Configured CMS errors fail closed rather than silently showing sample records. Source display for live records is pending a safe public source projection. Run `node services/research/index.mjs` with EDITORIAL_URL, MEILI_URL and MEILI_MASTER_KEY to submit a staging index; task completion, settings, atomic swap and public search integration remain pending. No external services have been started or tested. Crawl4AI, Firecrawl and ArchiveBox remain pending.
