@@ -17,6 +17,7 @@ jobs:
       - run: node --test services/research/ingest.test.mjs
 
       - run: node --test services/research/ranking.test.mjs
+      - run: node --test services/research/claim-draft.test.mjs
       - run: node --test services/research/candidates.test.mjs
 
       - run: npx playwright install --with-deps chromium
