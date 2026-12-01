@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "typecheck": "tsc --noEmit",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "ui:kokonut": "node scripts/install-kokonut.mjs"
   },
   "dependencies": {
     "next": "^16.0.0",
