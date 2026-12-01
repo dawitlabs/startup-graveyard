@@ -1,0 +1,25 @@
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: graveyard
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?required}
+      POSTGRES_DB: graveyard
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: [postgres:/var/lib/postgresql/data]
+  valkey:
+    image: valkey/valkey:8
+    command: ["valkey-server","--appendonly","yes"]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: [valkey:/data]
+  meilisearch:
+    image: getmeili/meilisearch:v1.12
+    environment:
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY:?required}
+      MEILI_ENV: production
+    ports: ["127.0.0.1:7700:7700"]
+    volumes: [meili:/meili_data]
+volumes:
+  postgres:
+  valkey:
+  meili:

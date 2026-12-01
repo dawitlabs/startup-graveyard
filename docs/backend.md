@@ -1,0 +1,3 @@
+# Backend checkpoint
+
+Separate Payload CMS service, draft/publish schema, PostgreSQL/Valkey/Meilisearch local compose and BullMQ review queue worker. These are untested scaffolds, not connected to the public frontend. Configure secrets locally, run compose, install service dependencies, generate Payload import map and migrations, then test first-admin bootstrap, authorization and publication rules. Root CI does not validate these services yet. Root TypeScript must exclude service code. Research worker deliberately does not fetch arbitrary URLs; implement allowlisted fetch with DNS/IP validation, redirect limits and evidence storage before enabling Crawl4AI or Firecrawl. ArchiveBox, ECharts, AI and newsletter remain pending. Never expose compose ports publicly.
