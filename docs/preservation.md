@@ -1,0 +1,3 @@
+# Preservation and graph checkpoint
+
+Sigma.js and Graphology render a sector membership graph at /graph, capped at 200 records with accessible links. No documented ownership or investment edges are asserted. Crawl4AI Python CLI and ArchiveBox CLI wrapper are optional, untested adapters; install separately in isolated environments. The environment flags are operator acknowledgements, not network security enforcement. Before enabling either, enforce outbound proxy/firewall restrictions, block private and metadata addresses, validate redirects, review copyright and source terms, and restrict snapshot access. ArchiveBox data directory must be initialized and backed up. Crawl4AI output is not yet wired into the evidence importer. No historical snapshots have been collected.
