@@ -1,0 +1,1 @@
+Shared header redesigned with compact original line mark, icon theme control, search link, active route states and mobile expandable menu. Escape and outside click dismiss the menu. Mobile breakpoint 850px. Build and physical device review pending.
