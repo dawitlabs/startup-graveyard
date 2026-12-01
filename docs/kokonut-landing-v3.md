@@ -1,0 +1,1 @@
+Added upstream Dot Field to final search CTA, with interactive disturbance disabled. Spoiler Text vendored but not rendered; important research content should not be hidden. No new dependencies. Build and visual review pending.
