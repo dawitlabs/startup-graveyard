@@ -1,0 +1,1 @@
+export default function Loading(){return <main className="editorial sg-content" aria-busy="true"><p role="status">Loading archive…</p><div className="sg-skeleton"/><div className="sg-skeleton"/><div className="sg-skeleton"/></main>}

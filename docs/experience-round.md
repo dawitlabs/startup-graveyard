@@ -1,0 +1,1 @@
+Bento research links, redesigned profile, global search dialog, native mobile bottom sheet, comparison, route loading state, scoped experience tokens and regression tests. Existing legacy CSS retained; full consolidation and physical device review pending. Global search submits to existing search route rather than live suggestions. No invented funding data.
