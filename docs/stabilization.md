@@ -1,0 +1,1 @@
+Vercel deployment dpl_8fPtCQoQ9Xia4JikrDVE8MDrknPT failed TS2353 because PDF.js v5 DocumentInitParameters does not accept isEvalSupported. Removed obsolete option. Build logs also report 1 moderate, 1 high, 1 critical vulnerability; audit remediation pending. No security checks disabled. Rebuild and browser tests required.
