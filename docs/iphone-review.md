@@ -1,0 +1,1 @@
+User screenshot revealed desktop scroll rail consuming mobile width, desktop shortcut, clipped filters, excessive row padding. Hide rail and command on phones, wrap chips, simplify record layout, compact header and search. Regression test added; latest CI and physical device review pending.
