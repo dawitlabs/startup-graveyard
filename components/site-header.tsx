@@ -4,7 +4,7 @@ import {useEffect,useRef,useState} from "react";
 import {usePathname} from "next/navigation";
 import {Menu,X,Search,ArrowUpRight} from "lucide-react";
 import {Theme} from "./theme";
-const links=[["Archive","/#archive"],["Insights","/insights"],["Industry map","/graph"],["Compare","/compare"],["Discover","/discover"]];
+const links=[["Archive","/#archive"],["Insights","/insights"],["Industry map","/graph"],["Compare","/compare"],["Discover","/discover"],["Studio","/studio"]];
 export default function SiteHeader(){
 const [open,setOpen]=useState(false);const path=usePathname();const toggle=useRef<HTMLButtonElement>(null);const root=useRef<HTMLElement>(null);
 useEffect(()=>{if(!open)return;const key=(e:KeyboardEvent)=>{if(e.key==="Escape"){setOpen(false);toggle.current?.focus()}};const outside=(e:PointerEvent)=>{if(!root.current?.contains(e.target as Node))setOpen(false)};document.addEventListener("keydown",key);document.addEventListener("pointerdown",outside);return()=>{document.removeEventListener("keydown",key);document.removeEventListener("pointerdown",outside)}},[open]);

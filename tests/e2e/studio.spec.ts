@@ -1,0 +1,1 @@
+import {test,expect} from "@playwright/test";test("studio search and selection",async({page})=>{await page.goto("/studio");await page.getByRole("textbox",{name:"Search studio records"}).fill("Quibi");await page.getByRole("button",{name:/Quibi/}).click();await expect(page.getByRole("heading",{name:"Quibi",exact:true})).toBeVisible()});
