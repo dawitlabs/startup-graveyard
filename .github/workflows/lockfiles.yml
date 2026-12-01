@@ -1,6 +1,11 @@
 name: Generate dependency lockfiles
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '**/package.json'
+      - '.github/workflows/lockfiles.yml'
 permissions:
   contents: read
 jobs:

@@ -1,0 +1,3 @@
+# Verified checkpoint
+
+GitHub Actions run 46596376890 on 5bcb29e: both jobs succeeded, including frontend production build, typecheck, research and ranking tests, browser tests, editorial install, import map, typecheck and PostgreSQL local API integration. Lockfile generation now triggers automatically when manifests or its workflow change. Dependency audit checks production dependencies across three services; high or critical findings fail the audit job. New runs are pending. Generated lockfiles must still be reviewed and committed. Production migrations, live HTTP auth, full license review, verified content and preview deployment remain outstanding.
