@@ -20,6 +20,7 @@ jobs:
       - run: node --test services/research/automation.test.mjs
       - run: node --test services/research/claim-draft.test.mjs
       - run: node --test services/research/candidates.test.mjs
+      - run: node --test services/research/archive-plan.test.mjs
 
       - run: npx playwright install --with-deps chromium
       - run: npm run test:e2e
