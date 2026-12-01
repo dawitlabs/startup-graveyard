@@ -1,0 +1,3 @@
+import {canonicalSource} from "./ingest.mjs";
+export function validateCandidates(input,hosts){if(!Array.isArray(input)||input.length>1000)throw Error("Expected at most 1000 candidates");const seen=new Set();return input.map(c=>{if(!c||typeof c.name!=="string"||!c.name.trim()||c.name.length>200||!Array.isArray(c.sources)||!c.sources.length||c.sources.length>20)throw Error("Invalid candidate");const name=c.name.trim();const key=name.toLowerCase();if(seen.has(key))throw Error("Duplicate candidate");seen.add(key);return {name,sources:[...new Set(c.sources.map(u=>canonicalSource(u,hosts)))],status:"pending-editorial-review"}})}
+export function planSources(candidates){return [...new Set(candidates.flatMap(c=>c.sources))]}

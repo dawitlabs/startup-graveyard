@@ -1,0 +1,26 @@
+[
+  {
+    "name": "Quibi",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Quibi"
+    ]
+  },
+  {
+    "name": "Juicero",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Juicero"
+    ]
+  },
+  {
+    "name": "Webvan",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Webvan"
+    ]
+  },
+  {
+    "name": "Pets.com",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Pets.com"
+    ]
+  }
+]
