@@ -13,3 +13,5 @@ jobs:
       - run: npm run typecheck
 
       - run: node --test services/research/ingest.test.mjs
+
+      - run: node --test services/research/ranking.test.mjs

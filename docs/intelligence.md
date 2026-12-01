@@ -1,0 +1,3 @@
+# Intelligence checkpoint
+
+Local Transformers.js MiniLM embedding CLI: `node services/research/classify.mjs path/to/evidence.json` after installing dependencies. First execution downloads model artifacts. Output is cosine similarity to candidate topic descriptions, not probabilities, causal findings or calibrated confidence. Input is truncated and model token limits apply. No output is published automatically. Model runtime, model license and quality validation remain pending; do not deploy until reviewed. Related startups currently use shared industry, not embeddings. Crawl4AI, ArchiveBox and Sigma.js remain pending.
