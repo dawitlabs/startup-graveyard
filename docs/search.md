@@ -1,0 +1,3 @@
+# Search checkpoint
+
+Public /search uses Meilisearch when configured and falls back to canonical archive filtering. Only slugs from the index are used; displayed records are intersected with currently published CMS records to avoid exposing stale unpublished entries. Index rebuild waits for asynchronous tasks, configures searchable/filterable fields, swaps staging and live indexes, then deletes old index. Run only one rebuild at a time; scheduler/locking and failure cleanup are pending. Use a restricted search-only key on the web server, never the master key. Results capped at 100 for indexed search; pagination pending. Live service testing is pending. Crawl4AI, ArchiveBox and AI remain pending.
