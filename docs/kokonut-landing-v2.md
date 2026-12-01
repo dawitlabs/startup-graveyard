@@ -1,0 +1,1 @@
+Four additional upstream MIT components: Split Flap Text for actual archive counts, Flick Card for company stories, Command Button for search focus, Stacked Empty State for no results. Structured footer. No demo metrics or invented company imagery. Build and visual verification pending.
