@@ -1,0 +1,1 @@
+Mobile layout changes: 320px minimum target, compact hero without physics shapes, static readable story cards on phones, touch targets, horizontal sector filters, responsive summary and footer. Added five viewport browser tests. Tests not yet executed; physical iOS Safari not verified.
