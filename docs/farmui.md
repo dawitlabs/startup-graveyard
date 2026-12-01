@@ -1,0 +1,3 @@
+# FarmUI integration
+
+The homepage uses the upstream FeatureBenito marquee, with a local utility import and Tailwind v4 animation tokens. Source: https://github.com/farming-labs/farm-ui/blob/main/apps/www/components/ui/FeatureBenito/marquee.tsx . License: https://github.com/farming-labs/farm-ui/blob/main/apps/www/LICENSE.md (preserved in THIRD_PARTY). The license permits open-source end products but restricts standalone redistribution and starter kits; do not treat FarmUI as MIT. This is an end-product integration, not a component distribution package. Other components and paid templates require separate review. Previous CI passed; this commit needs a fresh build and browser review.
