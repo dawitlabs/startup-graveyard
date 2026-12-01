@@ -22,7 +22,9 @@
     "echarts": "^5.6.0",
     "sigma": "^3.0.0",
     "graphology": "^0.26.0",
-    "geist": "^1.4.0"
+    "geist": "^1.4.0",
+    "@radix-ui/react-tabs": "^1.1.13",
+    "sonner": "^2.0.7"
   },
   "devDependencies": {
     "typescript": "^5.9.0",

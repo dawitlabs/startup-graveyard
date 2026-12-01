@@ -1,0 +1,1 @@
+Added Radix Tabs for accessible research categories and Sonner for bookmark feedback. Existing Lucide icons, shared design tokens, responsive search results and research cards retained. Dependency installation, lockfile regeneration, browser and deployment verification pending. No new research data.
